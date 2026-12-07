@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Mathematics Zone Academy</string>
+    <string name="app_tagline">Operations, Ledger &amp; Student Studio</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_finances">Finances</string>
+    <string name="nav_students">Students</string>
+    <string name="nav_tuition">Tuition</string>
+
+    <!-- Common Actions -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_close">Close</string>
+    <string name="action_back">Back</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_scan_receipt">Scan Receipt</string>
+    <string name="action_add_entry">Add Entry</string>
+    <string name="action_add_student">Add Student</string>
+    <string name="action_remind">Remind</string>
+    <string name="action_mark_paid">Mark Paid</string>
+    <string name="action_generate_invoices">Generate Invoices</string>
+    <string name="action_check_alerts_now">Check Alerts Now</string>
+
+    <!-- Firebase / AI Notice -->
+    <string name="ai_firebase_notice_title">Sample AI Mode (Firebase Required)</string>
+    <string name="ai_firebase_notice_body">Live Gemini receipt scanning requires Firebase AI Logic. Scans currently return editable sample extractions, and records are saved locally on this device.</string>
+    <string name="ai_sample_badge">Sample Extraction</string>
+    <string name="local_storage_notice">Records are saved locally on this device with Room SQLite. Enable Firebase anytime for cloud sync and live Gemini scanning.</string>
+
+    <!-- Notification Channel -->
+    <string name="notif_channel_tuition_name">Tuition Fee Reminders</string>
+    <string name="notif_channel_tuition_desc">Daily alerts for upcoming and overdue student tuition fees.</string>
+    <string name="notif_tuition_title">Mathematics Zone Academy — Tuition Alert</string>
+
+    <!-- Accessibility / Content Descriptions -->
+    <string name="cd_academy_banner">Mathematics Zone Academy decorative emerald and gold geometry banner</string>
+    <string name="cd_scanner_illustration">Receipt scanner viewfinder illustration</string>
+    <string name="cd_receipt_photo">Attached receipt photo</string>
+    <string name="cd_open_settings">Open academy settings</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_previous_month">Previous billing month</string>
+    <string name="cd_next_month">Next billing month</string>
+    <string name="cd_clear_search">Clear search query</string>
+</resources>
