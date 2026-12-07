@@ -1,0 +1,6 @@
+{
+  "name": "Mathematics Zone Academy",
+  "description": "Manage business income and expenses, scan receipts with AI, track student math progress, and send automated tuition fee reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
